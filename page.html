@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fbd6e8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>For my love 💌</title>
+<link rel="icon" href="@@note@@">
+<style>
+%%CSS%%
+</style>
+</head>
+<body data-scene="open">
+<div id="sky" aria-hidden="true">
+  <div class="backdrop"></div>
+  <div id="lights"></div>
+  <div id="balloons">
+    <div class="float f1"><i class="pink"></i></div>
+    <div class="float f2"><i class="lilac"></i></div>
+    <div class="float f3"><i class="pink"></i></div>
+    <div class="float f4"><i class="lilac"></i></div>
+    <div class="float f5"><i class="coral"></i></div>
+    <div class="float f6"><i class="pink"></i></div>
+    <div class="float f7"><i class="lilac"></i></div>
+    <div class="float f8"><i class="coral"></i></div>
+  </div>
+</div>
+<header id="bar">
+  <div class="mark"><i class="note" aria-hidden="true"></i>For my love<svg viewBox="0 0 36 32" aria-hidden="true"><path d="M15 29C13 25-2 9 6 5c5-3 10 6 10 9 4-7 13-15 16-9s-9 17-17 24Z"/></svg></div>
+  <button id="music" type="button" aria-label="Background music" aria-pressed="false">
+    <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M21 4.3a1.7 1.7 0 0 0-2-1.7L8 5a1.7 1.7 0 0 0-1.4 1.6V16c-.6-.1-1.2-.1-1.9 0-2 .4-3.3 1.9-3 3.5.3 1.6 2.1 2.4 4 2s3-1.7 3-3.2V10l10.2-2.2v5.4c-.6-.2-1.4-.2-2.1 0-2 .4-3.2 2-2.9 3.5.4 1.6 2.1 2.4 4.1 2s3-1.7 3-3.2Z"/></svg>
+    <span>Music off</span>
+  </button>
+  <div class="progress" aria-hidden="true"><div id="read"></div></div>
+</header>
+<main>
+  <section id="welcome" aria-labelledby="headline">
+    <div class="scene">
+      <h1 id="headline" tabindex="-1"><span>I'm sorry</span> <span class="nickname">aarurrururu<svg viewBox="0 0 360 28" preserveAspectRatio="none" aria-hidden="true"><path d="M5 23C94 1 273-4 355 14Q363 19 352 18C258 7 107 9 7 27Q-3 28 5 23Z"/></svg></span> <span class="emoji">🥺❤️</span></h1>
+      <div class="stage" id="hero">
+        <div class="shadow"></div>
+        <div class="figure" role="img" aria-label="A bashful boy holding out a little envelope sealed with a heart">
+          <img class="pose shy" src="@@shy@@" alt="">
+          <img class="pose teary" src="@@teary@@" alt="">
+          <img class="pose joy" src="@@joy@@" alt="">
+          <img class="pose kiss" id="kiss" src="@@kiss@@" alt="">
+          <svg class="accents" viewBox="0 0 400 300" fill="none" aria-hidden="true">
+            <g class="strokes" stroke-linecap="round" stroke-width="5">
+              <path d="M66 87Q54 78 43 74M76 75 64 57M60 101 44 100"/>
+            </g>
+            <g class="scribble" stroke-width="4.5" stroke-linejoin="round">
+              <path d="M332 95C334 82 320 56 332 54 342 52 345 69 345 69S363 48 367 61C371 74 345 82 332 95Z"/>
+            </g>
+          </svg>
+          <div class="water" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+      <p id="question">Do you wanna read something I wrote for you?</p>
+      <div class="actions">
+        <button class="pill yes" id="yes" type="button">YES <span>❤️</span></button>
+        <button class="pill no" id="no" type="button">NO <span>🥺</span></button>
+        <button class="pill yes" id="okay" type="button" hidden>Okay, I'll read it <span>❤️</span></button>
+        <button class="pill yes" id="continue" type="button" hidden>Read the letter <i class="note" aria-hidden="true"></i></button>
+      </div>
+      <button class="text-button" id="back" type="button" hidden>Go back</button>
+    </div>
+    <div class="signoff" aria-hidden="true">
+      <svg viewBox="0 0 160 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 17Q32 26 55 15C66 10 64 5 58 8C50 12 55 23 68 18M157 17Q128 26 105 15C94 10 96 5 102 8C110 12 105 23 92 18"/>
+        <path d="M80 24C84 19 93 11 87 8Q83 6 80 12Q75 4 72 9C68 14 77 20 80 24Z" fill="currentColor"/>
+      </svg>
+    </div>
+  </section>
+  <section id="letter" aria-label="Love letter" hidden>
+    <article>
+      <div class="seal" aria-hidden="true"><i class="note"></i><i class="coral"></i></div>
+      <div id="words">%%LETTER%%</div>
+      <div class="closing" aria-hidden="true"><i class="pink"></i></div>
+    </article>
+    <section id="ending" aria-labelledby="lastLine">
+      <h2 id="lastLine"><span class="first-half">I love you so much,</span> <span class="second-half">jaan jaan.</span> <span class="emoji">❤️</span></h2>
+      <div class="stage" id="final-stage" role="img" aria-label="A happy boy blowing you one more kiss">
+        <div class="shadow"></div>
+        <div class="glow coral" aria-hidden="true"></div>
+        <div class="together">
+          <img class="boy" src="@@boy@@" alt="">
+          <img class="girl" src="@@girl@@" alt="">
+          <img class="meet" src="@@meet@@" alt="">
+          <img class="hug" src="@@hug@@" alt="">
+        </div>
+      </div>
+      <button class="pill yes" id="hug" type="button">One hug, please? <span>🥺</span></button>
+      <button class="text-button" id="restart" type="button">Back to the beginning</button>
+      <span class="sr-only" id="status" role="status"></span>
+    </section>
+  </section>
+</main>
+<div id="effects" aria-hidden="true"></div>
+<script>
+%%JS%%
+</script>
+<!-- Bundled typeface licenses
+%%LICENSE%%
+-->
+</body>
+</html>
